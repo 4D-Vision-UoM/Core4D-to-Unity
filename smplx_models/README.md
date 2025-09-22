@@ -1,10 +1,22 @@
-# SMPL-X Models Directory
+# SMPL-X Models
 
-Download SMPL-X models from https://smpl-x.is.tue.mpg.de and place them here:
+This directory should contain the SMPL-X model files required for the CORE4D to Unity converter.
 
-Required files:
-- SMPLX_NEUTRAL.npz
-- SMPLX_MALE.npz (optional)
-- SMPLX_FEMALE.npz (optional)
+## Required Files
 
-After downloading, run: python setup_smplx_models.py
+The following files are needed in the `smplx/` subdirectory:
+- `SMPLX_FEMALE.npz`
+- `SMPLX_MALE.npz` 
+- `SMPLX_NEUTRAL.npz`
+
+## How to Obtain
+
+These files are too large for GitHub (>100MB each). Download them from the official SMPL-X website:
+
+1. Visit: https://smpl-x.is.tue.mpg.de/
+2. Register and download the models
+3. Place the `.npz` files in the `smplx_models/smplx/` directory
+
+## Usage
+
+The converter script `core4d_to_unity.py` will automatically load these models when processing CORE4D data.

@@ -4,3 +4,6 @@ __pycache__
 *.out
 results/
 /data
+
+# Large SMPL model files (>100MB)
+smplx_models/smplx/*.npz
