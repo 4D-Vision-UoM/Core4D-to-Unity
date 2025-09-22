@@ -1,0 +1,9 @@
+CORE4D to Unity Conversion Summary
+==================================
+Source: data/CORE4D_Synthetic_V1/CORE4D_Synthetic/00001_vtable4
+Person: person1
+Frames: 120
+Duration: 6.0s
+FPS: 20
+Unity JSON: core4d_person1_animation.json
+Description: CORE4D synthetic animation - person1 - table interaction
